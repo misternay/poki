@@ -15,8 +15,9 @@ packages:
   # pi (Mario Zechner's pi-mono agent loop and model providers), ported to Swift by Miguel de Icaza
   # (MIT). The chat's model loop is PiSwiftAgent; PiSwiftAI brings the providers and the ChatGPT login.
   PiSwift:
-    url: https://github.com/xibbon/PiSwift.git
-    revision: 13f157d78ec2eb1ed95d5623518ec92f8aaf7ef0 # v1.6.0
+    # v1.6.0 (13f157d) with the UTF-8 fix for Anthropic replies.
+    url: https://github.com/misternay/PiSwift.git
+    revision: 8e1cc17db751c12723adc1f98d5182a75fe4ef7c
   # Apple's MLX language model library (MIT) and Hugging Face's tokenizers (Apache 2.0), for the
   # model the owner can download to this iPhone: it decides for skills and writes Screen
   # History's notes where Apple Intelligence is missing.

@@ -48,9 +48,9 @@
     {
       "identity" : "piswift",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/xibbon/PiSwift.git",
+      "location" : "https://github.com/misternay/PiSwift.git",
       "state" : {
-        "revision" : "13f157d78ec2eb1ed95d5623518ec92f8aaf7ef0"
+        "revision" : "8e1cc17db751c12723adc1f98d5182a75fe4ef7c"
       }
     },
     {
